@@ -15,11 +15,11 @@ This repository is set up for writing `.typ` letters and converting images into 
 
 ## How to use the Image Conversion
 
-This project includes a custom AI skill for Cursor.
+All image tools use the same [one-line portrait prompt](prompts/line-art.txt). You can also paste it into another image tool with a photo. Add a short note about any details the drawing needs to preserve, such as a child's expression or the shape of a clipped hat.
 
 1. Drop your photos into the `raw_images` folder.
 2. In the Cursor chat, simply type `/convert-line-art` (or ask the AI to "convert my images").
-3. The AI will process the images using the specific fashion illustration style prompt and save the results in `line_art_images` with the same name.
+3. Check the faces, hands and outer contours against the original. The finished PNGs go in `line_art_images` with the same filename stems as the photos.
 
 ## Writing Letters
 
