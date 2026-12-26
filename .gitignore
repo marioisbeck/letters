@@ -7,6 +7,9 @@ letters/felien/whatsapp_export
 letters/felien/images
 letters/felien/videos
 
+# Personal address data
+letters/*/verzendlijst*.typ
+
 # OS
 .DS_Store
 
